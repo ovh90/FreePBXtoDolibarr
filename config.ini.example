@@ -1,0 +1,28 @@
+[ami]
+# FreePBX AMI connection settings
+host = 192.168.1.100
+port = 5038
+username = ami_user
+password = ami_password
+
+[dolibarr]
+# Dolibarr REST API settings
+base_url = http://your-dolibarr-server/api/index.php
+api_key = your_api_key_here
+
+[agents]
+# Map agent extensions to their machine IPs and ports
+# Format: extension = ip:port
+# The agent_listener.py runs on port 8080 by default
+1001 = 192.168.1.10:8080
+1002 = 192.168.1.11:8080
+1003 = 192.168.1.12:8080
+
+[settings]
+# Normalize phone numbers (remove spaces, dashes, parentheses, etc.)
+normalize_phone = true
+# Timeout for Dolibarr API calls in seconds
+api_timeout = 5
+# Log level: DEBUG, INFO, WARNING, ERROR
+log_level = INFO
+
